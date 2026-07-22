@@ -1,0 +1,9 @@
+{
+  "name": "pmandile-toolkit",
+  "version": "1.0.0",
+  "description": "Skills personales reutilizables de Pablo Mandile para Claude Code.",
+  "author": {
+    "name": "Pablo Mandile"
+  },
+  "license": "MIT"
+}

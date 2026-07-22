@@ -1,0 +1,17 @@
+{
+  "name": "pmandile-marketplace",
+  "owner": {
+    "name": "Pablo Mandile"
+  },
+  "plugins": [
+    {
+      "name": "pmandile-toolkit",
+      "source": "./plugins/pmandile-toolkit",
+      "description": "Skills personales reutilizables de Pablo Mandile para Claude Code (diagnóstico de CI, etc.).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pablo Mandile"
+      }
+    }
+  ]
+}
